@@ -1,0 +1,35 @@
+
+{
+  "id": "./",
+  "name": "clever شو | دستیار هوشمند زندگی و حافظه",
+  "short_name": "Clever Sho",
+  "description": "دستیار هوشمند زندگی و حافظه برای یادآوری کارها، ثبت محل وسایل، تقویت حافظه و تمرکز و مدیریت زندگی روزمره",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFFDF9",
+  "theme_color": "#E89954",
+  "categories": [
+    "lifestyle",
+    "productivity",
+    "utilities",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
